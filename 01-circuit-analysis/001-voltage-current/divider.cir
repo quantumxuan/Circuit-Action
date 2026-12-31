@@ -1,0 +1,7 @@
+Loaded voltage divider
+V1 a 0 DC 5
+R1 a m 10k
+R2 m 0 10k
+RL m 0 10k
+.op
+.end
